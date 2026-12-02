@@ -1,0 +1,29 @@
+.square {
+  width: 96px;
+  height: 96px;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.square:hover {
+  background: #273449;
+}
+
+.square:active {
+  transform: scale(0.96);
+}
+
+.square--x {
+  color: #38bdf8;
+}
+
+.square--o {
+  color: #f472b6;
+}
